@@ -105,7 +105,9 @@ src/modules/simulator/simulator_config.h
 src/systemcmds/topic_listener/listener_generated.cpp
 
 !src/drivers/distance_sensor/broadcom/afbrs50/Lib/*
-
+build/
+logs/
+*.ulg
 # colcon
 log/
 keys/
@@ -118,3 +120,4 @@ _emscripten_sdk/
 
 # Claude Code local settings
 .claude/settings.local.json
+
